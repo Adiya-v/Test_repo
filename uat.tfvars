@@ -47,4 +47,10 @@ blocked_ips = [
   {
     source_address = "203.0.113.1/32" #TEST - SRE-00000 - AWS WAF - IP Blocking - Test
   },
+  {
+    source_address = "46.198.224.187/32" #TEST - SRE-00000 - AWS WAF - IP Blocking - Test
+  },
+  {
+    source_address = "31.188.51.55/32" #TEST - SRE-00000 - AWS WAF - IP Blocking - Test
+  },
 ]

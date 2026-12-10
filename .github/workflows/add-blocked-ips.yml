@@ -1,0 +1,34 @@
+name: add-blocked-ips
+
+on:
+  workflow_dispatch:
+    inputs:
+      ips:
+        description: Comma separated IPs
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: add-blocked-ips
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Add IPs to uat.tfvars
+        env:
+          IPS: ${{ inputs.ips }}
+        run: python .github/scripts/add_ips.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "soar-bot"
+          git config user.email "soar-bot@users.noreply.github.com"
+          git add uat.tfvars
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Add blocked IPs (SOAR)"
+          git push

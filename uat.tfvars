@@ -32,22 +32,4 @@ blocked_ips = [
   {
     source_address = "46.198.224.167/32" #TEST - SRE-00000 - AWS WAF - IP Blocking - Test
   },
-  {
-    source_address = "77.90.175.20/32" #TEST - SRE-00000 - AWS WAF - IP Blocking - Test
-  },
-  {
-    source_address = "203.0.113.10/32" #TEST - SRE-00000 - AWS WAF - IP Blocking - Test
-  },
-  {
-    source_address = "203.0.113.1/32" #TEST - SRE-00000 - AWS WAF - IP Blocking - Test
-  },
-  {
-    source_address = "98.90.11.91/32" #TEST - SRE-00000 - AWS WAF - IP Blocking - Test
-  },
-  {
-    source_address = "77.97.175.20/32" #TEST - SRE-00000 - AWS WAF - IP Blocking - Test
-  },
-  {
-    source_address = "176.65.138.128/32" #TEST - SRE-00000 - AWS WAF - IP Blocking - Test
-  },
 ]
